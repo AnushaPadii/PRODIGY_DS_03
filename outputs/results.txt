@@ -1,10 +1,45 @@
-# Task 3: Decision Tree Results
+bank-additional-full.csv (41188, 21)
+   age        job  marital    education  default housing loan    contact month day_of_week  duration  campaign  pdays  previous     poutcome  emp.var.rate  cons.price.idx  cons.conf.idx  euribor3m  nr.employed   y
+0   56  housemaid  married     basic.4y       no      no   no  telephone   may         mon       261         1    999         0  nonexistent           1.1          93.994          -36.4      4.857       5191.0  no
+1   57   services  married  high.school  unknown      no   no  telephone   may         mon       149         1    999         0  nonexistent           1.1          93.994          -36.4      4.857       5191.0  no
+2   37   services  married  high.school       no     yes   no  telephone   may         mon       226         1    999         0  nonexistent           1.1          93.994          -36.4      4.857       5191.0  no
+3   40     admin.  married     basic.6y       no      no   no  telephone   may         mon       151         1    999         0  nonexistent           1.1          93.994          -36.4      4.857       5191.0  no
+4   56   services  married  high.school       no      no  yes  telephone   may         mon       307         1    999         0  nonexistent           1.1          93.994          -36.4      4.857       5191.0  no
 
-Best parameters: class_weight=balanced, max_depth=7, min_samples_leaf=20
+<class 'pandas.DataFrame'>
+RangeIndex: 41188 entries, 0 to 41187
+Data columns (total 21 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   age             41188 non-null  int64  
+ 1   job             41188 non-null  str    
+ 2   marital         41188 non-null  str    
+ 3   education       41188 non-null  str    
+ 4   default         41188 non-null  str    
+ 5   housing         41188 non-null  str    
+ 6   loan            41188 non-null  str    
+ 7   contact         41188 non-null  str    
+ 8   month           41188 non-null  str    
+ 9   day_of_week     41188 non-null  str    
+ 10  duration        41188 non-null  int64  
+ 11  campaign        41188 non-null  int64  
+ 12  pdays           41188 non-null  int64  
+ 13  previous        41188 non-null  int64  
+ 14  poutcome        41188 non-null  str    
+ 15  emp.var.rate    41188 non-null  float64
+ 16  cons.price.idx  41188 non-null  float64
+ 17  cons.conf.idx   41188 non-null  float64
+ 18  euribor3m       41188 non-null  float64
+ 19  nr.employed     41188 non-null  float64
+ 20  y               41188 non-null  str    
+dtypes: float64(5), int64(5), str(11)
+memory usage: 6.6 MB
+Missing values: 0 | Duplicates: 12
+
+{'tree__class_weight': 'balanced', 'tree__max_depth': 7, 'tree__min_samples_leaf': 20}
 
 Accuracy: 0.8497
 Baseline (always 'no'): 0.8873
-
               precision    recall  f1-score   support
 
           no       0.95      0.88      0.91      7308
@@ -13,3 +48,4 @@ Baseline (always 'no'): 0.8873
     accuracy                           0.85      8236
    macro avg       0.67      0.75      0.70      8236
 weighted avg       0.89      0.85      0.86      8236
+
